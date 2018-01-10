@@ -29,3 +29,6 @@ Apop_col_t(d, "income", income_vector);
 d->vector = apop_vector_map(income_vector, calc_taxes);
 apop_name_add(d->names, "tax owed", 'v');
 apop_data_show(d);}
+
+gcc -std=gnu99 taxes.c -o taxes.out -lapophenia - lgsl -lsqlite3
+./taxes.out
