@@ -13,3 +13,6 @@ gsl_vector_scale(one_col, i+1);
 apop_matrix_show(m);
 gsl_matrix_free(m);
 }
+
+gcc -std=gnu99 taxes.c -o taxes.out -lapophenia - lgsl -lsqlite3
+./taxes.out
