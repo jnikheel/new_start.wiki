@@ -19,3 +19,4 @@ printf("\n");
 return 0;
 }
 
+gcc -std=gnu99 bernoulli.c -o bernoulli.out -lgsl ./bernoulli.out
